@@ -1,5 +1,13 @@
 # Acceptance status
 
+## 0.1.4 compatibility
+
+The host suite runs against DSH `0.2.1-rc.5`, `0.3.0-rc.4` and `0.3.0-rc.5`. It checks the version gate without exemptions, display metadata, Skill registration, status dispatch, workspace access and disposal. Run `npm run test:host` with `DSH_HOST_MODULE_DIR` set as shown in the README.
+
+A local fixture using Shenhuo's MCP tool schemas registered 12 design tools and 11 companion tools in DSH Desktop 0.3.0-rc.5 modules. Both plugins queried the same test account. No paid operation was performed in this compatibility check.
+
+## Earlier releases
+
 Date: 2026-10-31. Results refer to this plugin, not other Shenhuo channels.
 
 | Boundary | Evidence | Status |

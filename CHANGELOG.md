@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4
+
+- Support DSH 0.3 starting with 0.3.0-rc.4. Use a new Standard session to access design tools.
+- Resolve uploads and downloads against the current local workspace and reject remote transfers.
+- Test package compatibility, localized metadata, Skill registration and tool dispatch on DSH 0.2 and 0.3.
+
 ## 0.1.3 — 2026-11-03
 
 - Expose a token-free, same-process Cordis connection capability for dsh-image-editor. The original 12 designer tools remain unchanged.
