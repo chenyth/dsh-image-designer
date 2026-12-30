@@ -28,9 +28,9 @@
 
 ## 安装
 
-`0.1.4` 支持 DSH `0.3.0-rc.4` 起的 0.3 系列，同时保留原有 0.2 兼容范围。Node.js 需满足宿主的版本要求。
+`0.1.5` 支持 DSH `0.4.0-rc.1` 起的 0.4 系列，保留原有 0.2 和 0.3 兼容范围。Node.js 需满足宿主的版本要求。
 
-DSH 0.3 请用**标准模式新建会话**并选择本地工作区。[内置聊天模式](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.5/docs/upgrade-guide/v0.3.0-rc.2/chat-tools/guide.zh.md)仅提供网页搜索和抓取工具。切换本地工作区后，上传和下载会跟随当前目录。远程或 SSH 工作区不支持文件传输。
+升级后请**新建会话并选择本地工作区**。DSH 0.3 和 0.4.0 候选版可用标准模式。若新版默认显示智能体模式，直接使用该模式。[内置聊天模式](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.2/packages/bundle/web-app/presets/chat.patch.yml)仅提供网页搜索和抓取工具。切换本地工作区后，上传和下载会跟随当前目录。远程或 SSH 工作区不支持文件传输。
 
 **从插件市场安装**：[awesome-dsh-plugin 收录 PR #10821](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/10821) 已于 2026-11-01 合并，可在使用该目录的市场中搜索“神火”或 `dsh-image-designer`。市场固定的安装包版本可能晚于 GitHub Releases；需要指定版本时使用 Release 中的 `.tgz`。
 
@@ -108,7 +108,7 @@ npm test
 npm run doctor
 npm pack
 
-npm install --prefix /tmp/dsh-image-designer-host --ignore-scripts @deepseek-ai/dsh@0.3.0-rc.5
+npm install --prefix /tmp/dsh-image-designer-host --ignore-scripts @deepseek-ai/dsh@0.4.0-rc.2
 DSH_HOST_MODULE_DIR=/tmp/dsh-image-designer-host/node_modules npm run test:host
 ```
 
@@ -120,4 +120,4 @@ DSH_HOST_MODULE_DIR=/tmp/dsh-image-designer-host/node_modules npm run test:host
 
 ## 图层编辑器连接复用
 
-在 DSH 0.3 中请搭配 `dsh-image-editor@0.2.1` 或更高兼容版本。自 `0.1.3` 起为 [dsh-image-editor](https://github.com/chenyth/dsh-image-editor) 提供进程内连接共享接口。图层插件复用本插件管理的个人 OAuth，不复制 Token、不新增另一套登录；本插件原有设计工具与流程保持。共享接口只允许账号、上传与图层工具，图层报价、任务恢复和文件交付由图层插件实现。已有连接缺少新权限时刷新原授权，不另建连接。
+在 DSH 0.4 中请搭配 `dsh-image-editor@0.2.2` 或更高兼容版本。自 `0.1.3` 起为 [dsh-image-editor](https://github.com/chenyth/dsh-image-editor) 提供进程内连接共享接口。图层插件复用本插件管理的个人 OAuth，不复制 Token、不新增另一套登录；本插件原有设计工具与流程保持。共享接口只允许账号、上传与图层工具，图层报价、任务恢复和文件交付由图层插件实现。已有连接缺少新权限时刷新原授权，不另建连接。

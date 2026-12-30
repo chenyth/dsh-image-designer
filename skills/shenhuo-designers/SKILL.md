@@ -1,12 +1,14 @@
 ---
 name: shenhuo-designers
-version: 0.1.2
+version: 0.1.5
 description: 使用神火个人账号委托实时可用设计师完成电商、社交内容、海报、品牌、办公、人像等图片设计；支持素材、匹配、追问、报价确认和交付。未授权时引导注册及 OAuth 授权，回复已授权后恢复。
 ---
 
 # 神火设计师
 
 ## DSH 调用入口
+
+按当前会话的工具列表调用。若宿主只提供 `run_code`，且 SDK 已列出 `shenhuo_status`，在程序中用 `inspect(await tools.shenhuo_status({}))` 检查连接。授权或刷新工具后，等下一次模型调用拿到新版工具列表再执行业务操作。若当前是仅提供网页工具的聊天模式，提示用户在标准模式或智能体模式新建会话，保留原任务 ID。
 
 先调用 `shenhuo_status`。未连接时调用 `shenhuo_connect` 并展示浏览器授权链接，等用户授权后核验。授权后，本 Skill 中的业务工具 `get_account`、`match_designer` 等对应实际 `shenhuo_get_account`、`shenhuo_match_designer` 等，按实时工具表调用。手动入口是 `/shenhuo-designers`。
 

@@ -1,5 +1,11 @@
 # Acceptance status
 
+## 0.1.5 compatibility
+
+The host suite covers DSH `0.2.1-rc.5`, `0.3.0-rc.4`, `0.3.0-rc.5`, `0.4.0-rc.1`, `0.4.0-rc.2` and `0.4.1-alpha.1`. It checks normal installation eligibility and dispatches status through the native registry. On DSH 0.3 and 0.4 it also exercises workspace changes and program-mode SDK dispatch with a test evaluator.
+
+On macOS, the Desktop `0.4.0-rc.2` modules passed 14 tests. A separate integration check with Image Editor `0.2.2` used one simulated MCP session with local service schemas. Both status calls reported the same account, with 12 design tools and 11 editor tools. This run made no paid requests.
+
 ## 0.1.4 compatibility
 
 The host suite runs against DSH `0.2.1-rc.5`, `0.3.0-rc.4` and `0.3.0-rc.5`. It checks the version gate without exemptions, display metadata, Skill registration, status dispatch, workspace access and disposal. Run `npm run test:host` with `DSH_HOST_MODULE_DIR` set as shown in the README.

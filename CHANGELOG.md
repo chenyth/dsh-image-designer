@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5
+
+- Support DSH 0.4 from `0.4.0-rc.1` while retaining the previous 0.2 and 0.3 ranges.
+- Test native dispatch and program-mode SDK calls. Keep the existing OAuth, quote and local delivery flow.
+- Document how to discover newly authorized tools on the next model step in program mode.
+
 ## 0.1.4
 
 - Support DSH 0.3 starting with 0.3.0-rc.4. Use a new Standard session to access design tools.

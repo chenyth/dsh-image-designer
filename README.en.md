@@ -10,9 +10,9 @@ This fictional book-club poster was delivered through the plugin's live MCP clie
 
 ## Install
 
-Version `0.1.4` supports DSH 0.3 starting at `0.3.0-rc.4` and retains the existing 0.2 range. Use a Node.js version supported by your host.
+Version `0.1.5` supports DSH 0.4 starting at `0.4.0-rc.1` and retains the previous 0.2 and 0.3 ranges. Use a Node.js version supported by your host.
 
-In DSH 0.3, **start a new Standard session** and select a local workspace. The [built-in Chat preset](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.5/docs/upgrade-guide/v0.3.0-rc.2/chat-tools/guide.md) only exposes web search and fetch. Transfers follow the current local workspace. Remote and SSH transfers are unsupported.
+After upgrading, **start a new session in a local workspace**. Use Standard on DSH 0.3 and 0.4.0 release candidates, or Agent on versions that offer it by default. The [built-in Chat preset](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.2/packages/bundle/web-app/presets/chat.patch.yml) only exposes web search and fetch. Transfers follow the current local workspace. Remote and SSH transfers are unsupported.
 
 [Marketplace submission #10821](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/10821) was merged on November 1, 2026. The marketplace's pinned package can lag behind GitHub Releases; use the release asset for the version you need.
 
@@ -56,7 +56,7 @@ npm test
 npm run doctor
 npm pack
 
-npm install --prefix /tmp/dsh-image-designer-host --ignore-scripts @deepseek-ai/dsh@0.3.0-rc.5
+npm install --prefix /tmp/dsh-image-designer-host --ignore-scripts @deepseek-ai/dsh@0.4.0-rc.2
 DSH_HOST_MODULE_DIR=/tmp/dsh-image-designer-host/node_modules npm run test:host
 ```
 
@@ -66,4 +66,4 @@ Plain ESM runs without install-time builds. `doctor` checks OAuth discovery and,
 
 ## Shared connection for Image Editor
 
-For DSH 0.3, use `dsh-image-editor@0.2.1` or a later compatible version. Since `0.1.3`, this plugin provides an in-process connection interface for [dsh-image-editor](https://github.com/chenyth/dsh-image-editor). The companion reuses the original personal OAuth session without copying credentials or creating another login. The original 12 designer tools remain unchanged. Shared calls are limited to account, upload and layer operations; quote confirmation, task recovery and file delivery remain the editor's responsibility. Newly published scopes refresh the existing grant first.
+For DSH 0.4, use `dsh-image-editor@0.2.2` or a later compatible version. Since `0.1.3`, this plugin provides an in-process connection interface for [dsh-image-editor](https://github.com/chenyth/dsh-image-editor). The companion reuses the original personal OAuth session without copying credentials or creating another login. The original 12 designer tools remain unchanged. Shared calls are limited to account, upload and layer operations; quote confirmation, task recovery and file delivery remain the editor's responsibility. Newly published scopes refresh the existing grant first.
